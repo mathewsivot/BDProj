@@ -1,0 +1,19 @@
+# Build output
+/out/
+/bin/
+*.class
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+
+# Editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~

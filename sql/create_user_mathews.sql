@@ -1,0 +1,3 @@
+CREATE USER IF NOT EXISTS 'mathews'@'localhost' IDENTIFIED BY '05081999';
+GRANT ALL PRIVILEGES ON bd_eventos.* TO 'mathews'@'localhost';
+FLUSH PRIVILEGES;
